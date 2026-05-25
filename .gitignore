@@ -1,0 +1,54 @@
+# =========================
+# DEPENDENCIAS NODE
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# COBERTURA DE TESTS
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# ARCHIVOS DE TEST / JEST
+# =========================
+jest-cache/
+
+# =========================
+# VARIABLES DE ENTORNO
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# SISTEMA OPERATIVO
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# PHP / COMPOSER
+# =========================
+vendor/
+composer.lock
+composer.phar
+
+# =========================
+# LOGS Y TEMPORALES
+# =========================
+*.log
+tmp/
+temp/
+
+# =========================
+# IDEs / EDITORES
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
